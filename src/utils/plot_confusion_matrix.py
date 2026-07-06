@@ -4,7 +4,7 @@ import seaborn as sns
 from sklearn.metrics import confusion_matrix
 
 
-def plot_confusion_matrix(model, X_test, y_test, model_name: str, save_path="results/"):
+def plot_confusion_matrix(model, X_test, y_test, model_name: str, save_path="results"):
 
     y_pred = model.predict(X_test)
 

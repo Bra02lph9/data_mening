@@ -15,6 +15,6 @@ def quick_data_check(df, target_col):
         print(target_corr[target_corr > 0.95])
 
 
-df = pd.read_csv("processed/blood_cells_filtered.csv")
+df = pd.read_csv("raw/blood_cells.csv")
 
 quick_data_check(df, "anomaly_label")
